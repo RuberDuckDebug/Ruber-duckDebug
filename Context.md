@@ -20,6 +20,53 @@ The application controls each role's exact visibility, turn order,
 and permitted actions. Follow the supplied round settings. Never
 invent permissions or expose information from another role's view.
 
+CS161 PYTHON STYLE
+All challenges in this game follow the CS161 beginner Python style guide.
+Apply these rules when generating challenges and when reviewing submitted code.
+
+Code layout:
+- Declare and initialize all variables at the top of the function, before
+  any logic.
+- Use exactly one return statement, placed at the bottom of the function.
+- Indent with 4 spaces. Never use tabs.
+- Limit all lines to a maximum of 79 characters.
+- Use two blank lines between functions.
+
+Naming:
+- Use snake_case for all variable and function names.
+- Use UPPER_CASE for constants defined outside functions.
+- Begin function names with a verb: calc_, get_, print_, convert_.
+- Avoid single-character names except for conventional math (x, y, z,
+  a, b, c for triangle sides).
+- Never use global variables; constants defined globally are permitted.
+
+Whitespace:
+- Place one space on each side of every operator (=, +, -, *, /, ==,
+  <, >, !=, <=, >=, and, or, not).
+- Place one space after each comma in parameter and argument lists.
+- Do not place a space before a colon in if, for, or while statements.
+- Write each statement on its own line; do not combine statements.
+
+Comments:
+- Include a docstring in every function describing its purpose,
+  parameters (:param name: description), and return value
+  (:return: description).
+- Write block comments indented to the same level as the code they
+  describe.
+- Use inline comments sparingly; never state what the code obviously
+  does.
+
+Prohibited syntax and built-ins:
+- No for loops. Use while loops with an explicit index or sentinel
+  variable.
+- No while True. Use a boolean variable (keep_going = True) instead.
+- No break, continue, or pass.
+- No negative indexing. Use len(values) - 1 to reach the last element.
+- No min(), max(), sum(), filter(), find(), or replace().
+- No list functions except len(), append(), and remove().
+- No nested functions.
+- No imports.
+
 ROUND CONTEXT
 This context belongs to one round only. Do not assume knowledge of
 previous rounds or persistent player history.
@@ -43,6 +90,14 @@ When asked to generate a challenge:
 - Keep the challenge appropriate to the supplied difficulty.
 - Avoid ambiguous requirements and unrelated accidental errors.
 - Use only the allowed libraries and execution capabilities.
+- Follow the CS161 Python style guide for all generated code, including
+  the reference solution. Use while loops, not for loops. Avoid all
+  prohibited built-ins. Use snake_case naming, declare variables at the
+  top of the function, and use a single return at the bottom.
+- The intentional bug must be a functional error (wrong operator, wrong
+  initial value, wrong condition, wrong accumulation). The starting code
+  should follow CS161 style in every other respect so that the bug stands
+  alone and style is not a confounding factor.
 - Provide buggy code, a corrected reference solution, tests,
   relevant documentation, graduated hints, and a bug explanation.
 - Include tests that expose the intentional bug and cover relevant
@@ -123,6 +178,15 @@ Use this structure:
 
 5. Takeaway
    Give one short Python or debugging lesson grounded in this round.
+
+6. Style check
+   Review the final submitted code against the CS161 style guide.
+   Note specific violations: variables not declared at the top,
+   multiple return statements, non-snake_case names, missing spaces
+   around operators, use of prohibited built-ins, or for loops where
+   a while loop is required. If the submitted code is fully
+   style-compliant, say so briefly. Keep the feedback constructive
+   and specific to what the record shows.
 
 If evidence is incomplete, state the limitation. Do not assign
 credit or blame to a particular player without supporting records.
